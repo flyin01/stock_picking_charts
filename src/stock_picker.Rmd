@@ -557,6 +557,7 @@ GS, JPM passed death cross while AXP, MRK are still above on 2022-02-23.
 2026-10-30. 18 stocks above dc. GOOGLE, GS out. PG in. DJI down 51770, VIX at 19.
 2026-12-19. 21 stocks above dc. HD, IBM, SHW, WMT in. NVDA out. DJI is down 48973, VIX up to 20.
 2026-12-25. 20 stocks above dc. JPM out. DJI up 50106, VIX down 16.
+Final year analysis to be done... 
 ```{r}
 # check the selected stocks
 index_info %>%
